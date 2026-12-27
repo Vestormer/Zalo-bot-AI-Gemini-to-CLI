@@ -53,6 +53,24 @@ A companion **Zalo Bot add-on** designed exclusively for **Antigravity CLI Contr
 
 ---
 
+## ☕ Support the Author
+
+If this free open-source tool saves you time or helps your daily workflow, you can support the author by starring ⭐ the repository or buying me a coffee:
+
+<details>
+<summary><strong>☕ Buy Me a Coffee (Vietnam Bank / VietQR)</strong></summary>
+
+<p align="center">
+  <br />
+  <img src="./assets/qr-donate.jpg" width="240" alt="Support Vestormer via VietQR" />
+  <br />
+  <sub>Scan with any Vietnamese banking app (VietQR). Every coffee helps keep these tools free &amp; actively maintained — thank you! ❤️</sub>
+</p>
+
+</details>
+
+---
+
 ## 📜 Credits & License
 
 - **License:** [MIT License](./LICENSE) — `Copyright (c) 2026 Vestormer`

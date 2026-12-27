@@ -53,6 +53,24 @@
 
 ---
 
+## ☕ Ủng Hộ Tác Giả
+
+Nếu phần mềm mã nguồn mở miễn phí này giúp ích cho công việc hằng ngày của bạn, hãy tặng dự án một ngôi sao ⭐ hoặc mời tác giả một ly cà phê để tiếp thêm động lực duy trì và cập nhật nhé:
+
+<details>
+<summary><strong>☕ Mời tác giả ly cà phê (Quét mã VietQR)</strong></summary>
+
+<p align="center">
+  <br />
+  <img src="./assets/qr-donate.jpg" width="240" alt="Ủng hộ Vestormer qua VietQR" />
+  <br />
+  <sub>Quét bằng ứng dụng ngân hàng bất kỳ (VietQR). Mọi sự ủng hộ dù nhỏ đều là nguồn động lực rất lớn — cảm ơn bạn thật nhiều! ❤️</sub>
+</p>
+
+</details>
+
+---
+
 ## 📜 Ghi Nhận & Bản Quyền
 
 - **Bản quyền:** [MIT License](./LICENSE) — `Copyright (c) 2026 Vestormer`
