@@ -1,0 +1,14 @@
+Backup/
+Backup_*/
+node_modules/
+data/
+app/data/
+.env
+.env.*
+*config*.json
+*cookie*
+*session*
+*.pem
+*.key
+*.log
+*.bak
