@@ -7,6 +7,10 @@
 ![Requires: Antigravity CLI Control](https://img.shields.io/badge/Requires-Antigravity%20CLI%20Control-7C3AED.svg)
 ![Platform: Windows](https://img.shields.io/badge/Platform-Windows-0078D6.svg)
 
+<p align="center">
+  <img src="./assets/banner.png" width="760" alt="Zalo Bot AI — Gemini to CLI" />
+</p>
+
 **Tiện ích Zalo Bot mở rộng** thiết kế dành riêng cho **Antigravity CLI Control** — hỗ trợ gửi thông báo trạng thái tức thì, chụp màn hình máy tính và kiểm tra tình trạng hoạt động từ xa ngay trên Zalo.
 
 > [!IMPORTANT]

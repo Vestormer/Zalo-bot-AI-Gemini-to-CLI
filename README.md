@@ -7,6 +7,10 @@
 ![Requires: Antigravity CLI Control](https://img.shields.io/badge/Requires-Antigravity%20CLI%20Control-7C3AED.svg)
 ![Platform: Windows](https://img.shields.io/badge/Platform-Windows-0078D6.svg)
 
+<p align="center">
+  <img src="./assets/banner.png" width="760" alt="Zalo Bot AI — Gemini to CLI" />
+</p>
+
 A companion **Zalo Bot add-on** designed exclusively for **Antigravity CLI Control** — delivering instant workflow notifications, desktop screenshot capture, and remote status monitoring right in Zalo.
 
 > [!IMPORTANT]
