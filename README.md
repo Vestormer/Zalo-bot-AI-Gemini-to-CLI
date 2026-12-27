@@ -1,34 +1,62 @@
-<div align="center">
-  <img src="app/assets/author-logo-dark.png" alt="Vestormer Logo" width="72" />
-  <h1>Zalo Bot AI — Gemini to CLI</h1>
-  <p><strong>Tiện ích Zalo Bot đồng bộ trực tiếp với Antigravity CLI Control — nhận thông báo, chụp màn hình và kiểm tra trạng thái từ xa.</strong></p>
+# Zalo Bot AI — Gemini to CLI
 
-  <p>
-    <img src="https://img.shields.io/badge/version-v1.0.0-00e5ff?style=flat-square" alt="v1.0.0" />
-    <img src="https://img.shields.io/badge/requires-Antigravity--CLI--Control-7c3aed?style=flat-square" alt="Requires Antigravity CLI Control" />
-    <img src="https://img.shields.io/badge/platform-Windows-0078D6?style=flat-square" alt="Windows" />
-  </p>
-</div>
+**🇺🇸 English** | [🇻🇳 Tiếng Việt](./README.vi.md)
 
-> **Dự án đi chung (Bắt buộc):**
-> Đây là mã nguồn mở rộng **dùng chung và chỉ hoạt động khi cài cùng [Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control)**. Hãy cài đặt và chạy `Antigravity-CLI-Control` trước khi kết nối Zalo Bot này.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+![Version: v1.0.0](https://img.shields.io/badge/Version-v1.0.0-00E5FF.svg)
+![Requires: Antigravity CLI Control](https://img.shields.io/badge/Requires-Antigravity%20CLI%20Control-7C3AED.svg)
+![Platform: Windows](https://img.shields.io/badge/Platform-Windows-0078D6.svg)
 
----
+A companion **Zalo Bot add-on** designed exclusively for **Antigravity CLI Control** — delivering instant workflow notifications, desktop screenshot capture, and remote status monitoring right in Zalo.
 
-## Tính năng chính
-
-- **Thông báo trạng thái tức thì qua Zalo:** Tự động gửi cảnh báo khi tiến trình AI trên Chatbot ↔ CLI chuyển sang `Chờ lệnh`, cần duyệt thủ công, gặp sự cố hoặc `Hoàn thành 100%`.
-- **Chụp màn hình trực tiếp:** Tích hợp tiện ích chụp màn hình (`zaloCapture.exe`) giúp gửi nhanh ảnh màn hình máy tính về Zalo để theo dõi trực quan.
-- **Kiểm tra trạng thái từ xa:** Theo dõi nhanh tình trạng hoạt động của cầu nối `Antigravity-CLI-Control` và phiên làm việc mà không cần ngồi trực tiếp trước máy.
-- **Khởi chạy gọn nhẹ:** Đóng gói kèm trình chạy `Zalo bot AI  Gemini to CLI.exe`, tích hợp mượt với hệ sinh thái plugin của [Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control).
+> [!IMPORTANT]
+> **Paired Project Required:** This repository works **together with and strictly requires [Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control)** to be installed and running first. It cannot operate standalone without Antigravity CLI Control.
 
 ---
 
-## Bắt đầu nhanh
+## ✨ Key Features
 
-1. Cài đặt và khởi chạy trước **[Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control)**.
-2. Tải mã nguồn về máy:
+- **Instant Zalo Status Notifications:** Automatically alerts you on Zalo when your Chatbot ↔ CLI workflow pauses at `Awaiting Command`, requires manual approval, encounters an error, or reaches `100% Completed`.
+- **Direct Desktop Screenshot Capture:** Includes the lightweight `zaloCapture.exe` capture utility to snap and send your computer screen directly to Zalo for visual monitoring.
+- **Remote Status Monitoring:** Quickly check the live state of your local **[Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control)** bridge and active AI sessions from anywhere.
+- **Lightweight Windows Launcher:** Ships with `Zalo bot AI  Gemini to CLI.exe` for seamless integration with the Antigravity CLI Control plugin ecosystem.
+
+---
+
+## 💻 System Requirements
+
+- **OS:** Windows 10 / 11 (64-bit)
+- **Required Host App:** **[Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control)** installed and running locally
+- **Messaging:** Zalo Bot configuration
+
+---
+
+## 🚀 Quick Start (Windows)
+
+1. Install and run **[Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control)** first.
+2. Clone this repository:
    ```powershell
    git clone https://github.com/Vestormer/Zalo-bot-AI-Gemini-to-CLI.git
    ```
-3. Mở **`Zalo bot AI  Gemini to CLI.exe`** và cấu hình kết nối Zalo Bot trên giao diện quản trị.
+3. Launch **`Zalo bot AI  Gemini to CLI.exe`** and configure your Zalo Bot connection in the control panel.
+
+---
+
+## 🔒 Security & Privacy
+
+- **Local Bridge Sync:** Communicates strictly with your local `Antigravity-CLI-Control` instance.
+- **Zero Secret Tracking:** Runtime data (`data/`, `app/data/`), config files (`*config*.json`), cookies, sessions, `.env*`, keys, and `Backup/` are excluded via `.gitignore`.
+
+---
+
+## 📜 Credits & License
+
+- **License:** [MIT License](./LICENSE) — `Copyright (c) 2026 Vestormer`
+- **Architecture:** Companion Zalo Bot plugin built exclusively for **[Antigravity-CLI-Control](https://github.com/Vestormer/Antigravity-CLI-Control)** on Windows.
+- **Disclaimer & Trademarks:** Independent community open-source project; not affiliated with, endorsed by, or sponsored by Google, Antigravity, or Zalo. Provided **"AS IS"** under the MIT License. *Google, Gemini, Antigravity, Zalo, and Windows are trademarks of their respective owners.*
+
+<p align="center">
+  <img src="./assets/logo.png" width="96" alt="Vestormer Logo" />
+  <br />
+  <sub>Built with passion by Vestormer · MIT License</sub>
+</p>
